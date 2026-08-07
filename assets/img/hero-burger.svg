@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900" role="img">
+  <defs>
+    <linearGradient id="bt9" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#F0B463"/>
+      <stop offset="45%" stop-color="#D9913F"/>
+      <stop offset="100%" stop-color="#A9642A"/>
+    </linearGradient>
+    <linearGradient id="bb9" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#D9913F"/>
+      <stop offset="100%" stop-color="#8E521F"/>
+    </linearGradient>
+    <linearGradient id="pt9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6B3B22"/>
+      <stop offset="100%" stop-color="#3E2013"/>
+    </linearGradient>
+    <linearGradient id="ch9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFC43D"/>
+      <stop offset="100%" stop-color="#E8912B"/>
+    </linearGradient>
+    <linearGradient id="lt9" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8CBF4A"/>
+      <stop offset="100%" stop-color="#5E8F2E"/>
+    </linearGradient>
+    <radialGradient id="gl9" cx="50%" cy="55%" r="60%">
+      <stop offset="0%" stop-color="#4a231a"/>
+      <stop offset="55%" stop-color="#1e1614"/>
+      <stop offset="100%" stop-color="#141110"/>
+    </radialGradient>
+    <radialGradient id="hglow" cx="50%" cy="52%" r="55%">
+      <stop offset="0%" stop-color="#5d2a1c"/>
+      <stop offset="50%" stop-color="#241a17"/>
+      <stop offset="100%" stop-color="#141110"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#hglow)"/>
+  <circle cx="450" cy="470" r="330" fill="#C1272D" opacity=".14"/>
+  <circle cx="450" cy="470" r="235" fill="#C1272D" opacity=".10"/>
+  <path d="M300 257.88888888888886 c-30 -50 30 -70 0 -120 c-25 -45 20 -60 4 -100" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="14" stroke-linecap="round"/><path d="M450 257.88888888888886 c-30 -50 30 -70 0 -120 c-25 -45 20 -60 4 -100" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="14" stroke-linecap="round"/><path d="M600 257.88888888888886 c-30 -50 30 -70 0 -120 c-25 -45 20 -60 4 -100" fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="450" cy="733.9" rx="263.2" ry="26.1" fill="#000" opacity=".45"/>
+    <path d="M215.0 629.5 h470.0 v38.8 a235.0 59.9 0 0 1 -470.0 0 Z" fill="url(#bb9)"/>
+    <rect x="215.0" y="629.5" width="470.0" height="9.1" rx="3.9" fill="#F3C078" opacity=".55"/>
+    <rect x="198.5" y="582.5" width="502.9" height="44.4" rx="20.2" fill="url(#pt9)"/>
+    <rect x="289.1" y="594.9" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="394.7" y="594.9" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="500.3" y="594.9" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="605.9" y="594.9" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="210.3" y="561.6" width="479.4" height="20.9" rx="6.5" fill="url(#ch9)"/>
+    <path d="M267.8 578.6 q9.1 23.5 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M387.7 578.6 q9.1 36.6 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M507.5 578.6 q9.1 23.5 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M627.4 578.6 q9.1 36.6 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M243.2 556.4 q56.4 -18.3 112.8 0 q56.4 18.3 112.8 0" fill="none" stroke="#B4472F" stroke-width="14.4" stroke-linecap="round"/>
+    <path d="M454.7 556.4 q56.4 -18.3 112.8 0 q56.4 18.3 112.8 0" fill="none" stroke="#B4472F" stroke-width="14.4" stroke-linecap="round"/>
+    <rect x="198.5" y="496.3" width="502.9" height="44.4" rx="20.2" fill="url(#pt9)"/>
+    <rect x="289.1" y="508.8" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="394.7" y="508.8" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="500.3" y="508.8" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="605.9" y="508.8" width="45.3" height="7.1" rx="2.6" fill="#2a140c" opacity=".55"/>
+    <rect x="210.3" y="475.4" width="479.4" height="20.9" rx="6.5" fill="url(#ch9)"/>
+    <path d="M267.8 492.4 q9.1 23.5 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M387.7 492.4 q9.1 36.6 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M507.5 492.4 q9.1 23.5 18.3 0 Z" fill="url(#ch9)"/>
+    <path d="M627.4 492.4 q9.1 36.6 18.3 0 Z" fill="url(#ch9)"/>
+    <ellipse cx="337.2" cy="462.4" rx="89.3" ry="14.4" fill="#C8352C"/>
+    <ellipse cx="337.2" cy="461.1" rx="61.1" ry="7.8" fill="#E4655A" opacity=".75"/>
+    <ellipse cx="562.8" cy="462.4" rx="89.3" ry="14.4" fill="#C8352C"/>
+    <ellipse cx="562.8" cy="461.1" rx="61.1" ry="7.8" fill="#E4655A" opacity=".75"/>
+    <path d="M186.8 444.1 q37.6 -28.7 75.2 0 q37.6 -28.7 75.2 0 q37.6 -28.7 75.2 0 q37.6 -28.7 75.2 0 q37.6 -28.7 75.2 0 q37.6 -28.7 75.2 0 q37.6 -28.7 75.2 0 v5.2 h-526.4 Z" fill="url(#lt9)"/>
+    <path d="M215.0 370.6 a235.0 125.3 0 0 1 470.0 0 Z" fill="url(#bt9)"/>
+    <path d="M215.0 370.6 a235.0 125.3 0 0 1 470.0 0 v7.8 h-470.0 Z" fill="#B4712F" opacity=".45"/>
+    <ellipse cx="321.2" cy="346.5" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(-29 321.2 346.5)"/>
+    <ellipse cx="360.3" cy="330.6" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(0 360.3 330.6)"/>
+    <ellipse cx="385.9" cy="316.5" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(4 385.9 316.5)"/>
+    <ellipse cx="415.9" cy="310.7" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(-10 415.9 310.7)"/>
+    <ellipse cx="454.0" cy="297.0" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(18 454.0 297.0)"/>
+    <ellipse cx="483.1" cy="305.0" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(-31 483.1 305.0)"/>
+    <ellipse cx="544.9" cy="299.9" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(7 544.9 299.9)"/>
+    <ellipse cx="562.1" cy="329.1" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(20 562.1 329.1)"/>
+    <ellipse cx="571.8" cy="343.3" rx="9.1" ry="5.2" fill="#FBEBC8" opacity=".92" transform="rotate(14 571.8 343.3)"/>
+</svg>
